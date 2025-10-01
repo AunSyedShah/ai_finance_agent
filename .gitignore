@@ -1,0 +1,61 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.env
+.env
+.DS_Store
+*.sqlite3
+*.db
+*.log
+venv/
+env/
+*.egg-info/
+.build/
+build/
+dist/
+__pycache__/
+*.py[cod]
+*.sqlite
+.idea/
+.vscode/
+*.ipynb_checkpoints
+sandbox_uploads/
+output.xlsx
+output*.xlsx
+*.xlsx
+*.xls
+*.xlsm
+*.xlsx~
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# Python virtual env
+.venv/
+
+# pip cache
+pip-wheel-metadata/
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Editor directories and files
+.vscode/
+.idea/
+
+# dotenv
+.env
+
+# AgentOS / agno
+agent_ui/
+agent-ui/
+
+# Logs
+logs/
+*.log
